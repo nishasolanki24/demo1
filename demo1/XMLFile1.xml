@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Advertisements>
+	<Ad>
+		<ImageUrl>~\images\flower.webp</ImageUrl>
+		<NavigateUrl>https://google.com</NavigateUrl>
+		<AlternateText>Morpankh</AlternateText>
+		<Impressions>10</Impressions>
+	</Ad>
+
+	<Ad>
+		<ImageUrl>~\images\morpankh.jpg</ImageUrl>
+		<NavigateUrl>https://microsoft.com</NavigateUrl>
+		<AlternateText>flower</AlternateText>
+		<Impressions>50</Impressions>
+	</Ad>
+</Advertisements>
